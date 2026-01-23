@@ -1,0 +1,7 @@
+HELLO,
+this is a repo keeping track of the assignments in the course ADVANCED CFD IN IITH.
+currently;
+1)basic outline handling both neumann and dirichlett condtions has been completed.
+2)there is no convergence, we are merely setting max iterations. SO code is not giving tridiagonal matrix by itself. 
+
+By next assignment i will complete it.(assigments ungraded, but submission was mandatory.)
